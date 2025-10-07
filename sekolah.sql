@@ -47,3 +47,10 @@ FROM siswa
 JOIN nilai ON siswa.id = nilai.siswa_id
 GROUP BY siswa.nama;
 
+-- Update jurusan salah satu siswa
+UPDATE siswa SET jurusan = 'Bahasa' WHERE id = 2;
+
+-- Hapus satu data nilai siswa
+DELETE FROM nilai WHERE id = 6; -- sesuaikan dengan id yang ingin dihapus
+
+
