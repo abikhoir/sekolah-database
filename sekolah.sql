@@ -34,3 +34,16 @@ VALUES
 (3, 'Biologi', 88),
 (4, 'Bahasa Inggris', 92),
 (5, 'Sosiologi', 75);
+
+-- Tampilkan semua siswa
+SELECT * FROM siswa;
+
+-- Tampilkan siswa dengan jurusan IPA
+SELECT * FROM siswa WHERE jurusan = 'IPA';
+
+-- Tampilkan nilai rata-rata tiap siswa
+SELECT siswa.nama, AVG(nilai.nilai) AS rata_nilai
+FROM siswa
+JOIN nilai ON siswa.id = nilai.siswa_id
+GROUP BY siswa.nama;
+
